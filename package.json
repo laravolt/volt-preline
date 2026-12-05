@@ -61,8 +61,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@remix-run/ui": "0.13.1",
-    "preline": "5.0.0"
+    "@remix-run/ui": "0.14.0",
+    "preline": "5.1.0"
   },
   "peerDependencies": {
     "remix": "^3.1.0",
@@ -70,11 +70,11 @@
     "@tailwindcss/forms": "^0.5.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/cli": "4.3.5",
     "@tailwindcss/forms": "0.5.11",
     "@types/node": "26.6.6",
-    "remix": "3.2.0",
+    "remix": "3.3.0",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2"
   }
